@@ -1,0 +1,28 @@
+# Finite Notes
+
+[中文](README.zh-CN.md) · [How to report a counterexample](CONTRIBUTING.md)
+
+Short notes by Suvun on algorithms and discrete mathematics. Each note includes a concrete example, an argument you can inspect, and a check you can run offline.
+
+## 01 · How far should a sorting window slide?
+
+Sort 1,000 descending keys by repeatedly sorting windows of 20 from left to right. Stop each pass at the first window that reaches the end. A half-window stride takes **9,801** window sorts. Moving 13 positions takes **5,929**. Moving 14 takes **5,964**.
+
+![Window sorts by stride from 8 to 16. The fewest calls occur at stride 13.](notes/P017/strides.svg)
+
+[Read P017](notes/P017/README.md) · [Proof](notes/P017/proof.md) · [All 19 strides](notes/P017/demo.txt)
+
+This counts exact window sorts. The example does not measure the cost or accuracy of an AI ranking system.
+
+## Reproduce the example
+
+With Python 3.9+ and no dependencies, run from the repository root.
+
+~~~sh
+python3 -I -B notes/P017/demo.py
+python3 -I -B notes/P017/check.py
+~~~
+
+The first command shows a six-key trace and the full stride table. The second checks file digests and compares the simulation and finite tests with their expected outputs. The final line should read `PASS`.
+
+AI tools contributed to the proofs, code and writing. There is no claim of priority or independent human peer review. [Citation](CITATION.cff) · [Licensing](LICENSE.md)

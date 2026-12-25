@@ -1,0 +1,18 @@
+Hand example and N(t) for k=4, s=3: OK
+All 0-1 inputs, n<=13: 454 triples
+All permutations, n<=7: 83 triples
+Decreasing arrays: 6000 triples, plus 600 random triples
+One-pass recurrence: 14844 (word,k,s) cases
+Two regimes: 25665 values of N(t)
+Stride bound: k<=300, equality for 100 values of k
+Constant k^2/(sV) for k=60: s=40 gives 9/4 and s=30 gives 4
+n=1000, k=20: stride, passes, windows, rough count n/(k-s)
+  10 99 9801 100
+  13 77 5929 143
+  15 100 6700 200
+  18 248 13888 500
+  19 495 26235 1000
+Wrong rule ceil(n/(k-s)): rejected by 354 of 454 triples
+Wrong rule u=t only: rejected by 8 of 454 triples
+Wrong rule N(t)+1: rejected by 76 of 454 triples
+Wrong rule 'half window is best': rejected at n=1000, k=20, 5929 < 9801
