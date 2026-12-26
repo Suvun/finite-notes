@@ -1,9 +1,9 @@
 cff-version: 1.2.0
-message: "Please cite the version of this note that you used."
-title: "Finite Notes P017 — Sorting with overlapping sliding windows"
+message: "Please cite the version of this collection that you used."
+title: "Finite Notes — Algorithms and discrete mathematics"
 authors:
   - name: "Suvun"
-version: "0.1.0"
+version: "0.2.0"
 type: software
 repository-code: "https://github.com/Suvun/finite-notes"
-abstract: "Exact worst-case pass counts for overlapping sorting windows, with a proof and reproducible Python checks. AI-assisted."
+abstract: "Sliding-window sorting and regular bipartite graphs with reproducible offline checks. AI-assisted."

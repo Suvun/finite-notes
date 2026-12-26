@@ -1,0 +1,2 @@
+vertices=162 edges=324 degree=4
+connected=yes bipartite=yes diameter=5

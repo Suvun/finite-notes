@@ -1,0 +1,2 @@
+vertices=260 edges=390 degree=3
+connected=yes bipartite=yes diameter=8
