@@ -1,0 +1,18 @@
+n=2: max 2D-D'=1 (attained 2), max D-D'=0 (attained 2)
+n=3: max 2D-D'=3 (attained 4), max D-D'=0 (attained 6)
+n=4: max 2D-D'=7 (attained 6), max D-D'=1 (attained 4)
+n=5: max 2D-D'=13 (attained 8), max D-D'=3 (attained 4)
+n=6: max 2D-D'=21 (attained 10), max D-D'=6 (attained 4)
+n=7: max 2D-D'=31 (attained 12), max D-D'=10 (attained 4)
+n=8: max 2D-D'=43 (attained 14), max D-D'=15 (attained 4)
+n=9: max 2D-D'=57 (attained 16), max D-D'=21 (attained 4)
+Weighted maxima for 101 weights in [1,6] and the frontier, n=2..9: OK
+Loss identity and proof inequalities, n=2..7, 2956 orders: OK
+n=10: subset DP gives (73, 18) and (28, 4)
+n=11: subset DP gives (91, 20) and (36, 4)
+n=12: subset DP gives (111, 22) and (45, 4)
+n=13: subset DP gives (133, 24) and (55, 4)
+Equality families, n=2..120: OK
+Example n=6: xi(X->Y)=-2/7, xi(Y->X)=8/35, gap=18/35
+Data-level inequalities, 2000 random samples: OK
+Five false variants rejected for each n=4..9: OK

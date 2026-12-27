@@ -4,6 +4,14 @@
 
 Short notes by Suvun on algorithms and discrete mathematics. Each note includes a concrete example, an argument you can inspect, and a check you can run offline.
 
+## 03 · Swap the columns. How far can rank correlation move?
+
+Order six pairs by X and read the Y ranks as 1, 6, 2, 5, 3, 4. Swapping the columns takes Chatterjee’s coefficient from −2/7 to 8/35. **18/35** is the largest possible gap for six pairs without ties.
+
+[Work through P021](notes/P021/README.md) · [Proof](notes/P021/proof.md) · [Expected output](notes/P021/expected.txt)
+
+Run `python3 -I -B notes/P021/check.py` from the repository root. Expect a final `PASS`.
+
 ## 02 · Three edges per vertex, eight hops across
 
 With 260 vertices and 390 edges, a circular ladder has diameter 66. A different wiring brings that down to eight. Explore three bipartite graphs and check every distance offline.
