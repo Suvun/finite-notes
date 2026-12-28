@@ -3,7 +3,7 @@ message: "Please cite the version of this collection that you used."
 title: "Finite Notes — Algorithms and discrete mathematics"
 authors:
   - name: "Suvun"
-version: "0.3.0"
+version: "0.4.0"
 type: software
 repository-code: "https://github.com/Suvun/finite-notes"
-abstract: "Sliding-window sorting, regular bipartite graphs and directional rank correlation with reproducible offline checks. AI-assisted."
+abstract: "Sliding-window sorting, regular bipartite graphs, directional rank correlation and the common-factor game with reproducible offline checks. AI-assisted."

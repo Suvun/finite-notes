@@ -1,0 +1,12 @@
+Game value from the gcd payoff, all n in 2..250: OK
+Exact cover/weight pairs, all n in 251..2500: OK
+n=437: pi(n)-pi(sqrt n)=76, 1/v=153/2, correction=1/2
+n=2209: pi(n)-pi(sqrt n)=314, 1/v=315, correction=1
+n=11880: pi(n)-pi(sqrt n)=1395, 1/v=1396, correction=1
+n=11881: pi(n)-pi(sqrt n)=1394, 1/v=1396, correction=2
+Cube restriction leaves D unchanged, 4 <= n <= 20000: OK
+Explicit-estimate threshold is below 1406: OK
+D on 2..8000: {0: 2839, 1: 1320, 2: 3840}
+0/1 form first fails at 437; correction first exceeds 1 at 11881
+n=19444561^2: q=19590359 gives D >= 205, correction >= 205/2
+Rejected: correction 1/2 at 2209; 0/1 form up to 11880; an overweight column strategy at 437

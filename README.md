@@ -4,6 +4,14 @@
 
 Short notes by Suvun on algorithms and discrete mathematics. Each note includes a concrete example, an argument you can inspect, and a check you can run offline.
 
+## 04 · Where does the extra half come from?
+
+Choose integers from 2 to 437 simultaneously. The first player scores one point for a shared factor greater than one. The best guaranteed expected score is **2/153**. Three products, 323, 391 and 437, explain the half in its reciprocal.
+
+[Work through P022](notes/P022/README.md) · [Proof](notes/P022/proof.md) · [Expected output](notes/P022/expected.txt)
+
+Run `python3 -I -B notes/P022/check.py` from the repository root. Expect a final `PASS`.
+
 ## 03 · Swap the columns. How far can rank correlation move?
 
 Order six pairs by X and read the Y ranks as 1, 6, 2, 5, 3, 4. Swapping the columns takes Chatterjee’s coefficient from −2/7 to 8/35. **18/35** is the largest possible gap for six pairs without ties.
