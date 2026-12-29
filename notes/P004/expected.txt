@@ -1,0 +1,8 @@
+Lower certificate: both tails and 155 subintervals
+5.0252659047 < threshold < 5.0252659048
+ratio 6: cycle at gamma=1.98431
+ratio 7: cycle at gamma=1.94983
+ratio 8: cycle at gamma=1.90914
+ratio 10: cycle at gamma=1.82810
+ratio 16: cycle at gamma=1.64542
+ratio 32: cycle at gamma=1.42151

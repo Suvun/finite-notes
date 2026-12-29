@@ -2,7 +2,15 @@
 
 [中文](README.zh-CN.md) · [How to report a counterexample](CONTRIBUTING.md)
 
-Short notes by Suvun on algorithms and discrete mathematics. Each note includes a concrete example, an argument you can inspect, and a check you can run offline.
+Short notes by Suvun on algorithms, discrete mathematics and optimization. Each note includes a concrete example, an argument you can inspect, and a check you can run offline.
+
+## 05 · When can a locally stable step cycle?
+
+For one-dimensional unregularized logistic regression with no intercept, take full gradient steps of size γ divided by the curvature at the optimum, 0 < γ < 2. With both signs and no zeros, an absolute feature ratio of **5** guarantees convergence from every start. At **6** a sample can cycle.
+
+[Try P004](notes/P004/README.md) · [Proof](notes/P004/proof.md) · [Expected output](notes/P004/expected.txt)
+
+Run `python3 -I -B notes/P004/check.py` from the repository root. Expect a final `PASS`.
 
 ## 04 · Where does the extra half come from?
 
