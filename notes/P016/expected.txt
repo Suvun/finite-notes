@@ -1,0 +1,12 @@
+4231: forward 3, backward 3, order 1,3,2 takes 2, optimum 2
+Sweep formula and two-bubble bound, n=2..6: 89438 order-input pairs: OK
+Descending input attains the maximum for all 153 orders, n=2..6: OK
+Best order against all orders, n=2..6: 872 single inputs, 500 sets: OK
+Random inputs up to n=34, half with repeated keys: 400: OK
+Odd-even rounds, full-length criterion and count, all n=1..8: OK
+Full-length counts n=1..12 (recurrence): 0 0 2 4 32 88 992 3184 53408 184480 4569536 16298944
+False variants rejected, counterexamples found:
+  potential with opposite sign: 40696
+  forward bubble alone is always worst: 294
+  round formula without parity term: 24282
+  full-length criterion with odd m allowed: 8841

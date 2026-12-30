@@ -4,6 +4,14 @@
 
 Short notes by Suvun on algorithms, discrete mathematics and optimization. Each note includes a concrete example, an argument you can inspect, and a check you can run offline.
 
+## 06 · Is descending order still a worst case?
+
+Sort 4, 2, 3, 1 by comparing each adjacent pair of positions once per sweep. Either direction of bubble sort needs **three** sweeps. Comparing the two ends before the middle takes **two**. Fix any order and repeat it. Descending input always takes the maximum number of sweeps, possibly tied with other inputs.
+
+[Try P016](notes/P016/README.md) · [Proof](notes/P016/proof.md) · [Expected output](notes/P016/expected.txt)
+
+Run `python3 -I -B notes/P016/check.py` from the repository root. Expect a final `PASS`.
+
 ## 05 · When can a locally stable step cycle?
 
 For one-dimensional unregularized logistic regression with no intercept, take full gradient steps of size γ divided by the curvature at the optimum, 0 < γ < 2. With both signs and no zeros, an absolute feature ratio of **5** guarantees convergence from every start. At **6** a sample can cycle.

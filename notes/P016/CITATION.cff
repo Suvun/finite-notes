@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite this proof draft with its note ID and version."
+title: "P016 — Sorting by repeated adjacent comparisons in a fixed order"
+authors:
+  - name: "Suvun"
+version: "0.1.0"
+type: software
+abstract: "AI-assisted mathematical note with reproducible checks. Unrefereed draft."
