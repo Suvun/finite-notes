@@ -4,6 +4,14 @@
 
 Short notes by Suvun on algorithms, discrete mathematics and optimization. Each note includes a concrete example, an argument you can inspect, and a check you can run offline.
 
+## 07 · Where did the two fives go?
+
+The Wang–Zhang map turns 5 + 5 + 1 + 1 + 1 into 7 + 4 + 2. The first gap gives a positive residue of 1. Two other positions give **2**, the number of fives in the original partition.
+
+[Try P001](notes/P001/README.md) · [Proof draft](notes/P001/proof.md) · [Expected output](notes/P001/expected.txt)
+
+Run `python3 -I -B notes/P001/check.py` from the repository root. Expect a final `PASS`.
+
 ## 06 · Is descending order still a worst case?
 
 Sort 4, 2, 3, 1 by comparing each adjacent pair of positions once per sweep. Either direction of bubble sort needs **three** sweeps. Comparing the two ends before the middle takes **two**. Fix any order and repeat it. Descending input always takes the maximum number of sweeps, possibly tied with other inputs.
