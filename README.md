@@ -4,6 +4,14 @@
 
 Short notes by Suvun on algorithms, discrete mathematics and optimization. Each note includes a concrete example, an argument you can inspect, and a check you can run offline.
 
+## 08 · What does a 50% larger AdaBoost step cost?
+
+Four rules each miss a different one of four examples. Always choose a rule with the least weighted error. Scaling the usual step by 1.5 lowers the limiting minimum normalized margin from **1/2 to 1/3**, even as exponential loss vanishes. The exact limit is specific to this family.
+
+[Try P020](notes/P020/README.md) · [Proof draft](notes/P020/proof.md) · [Expected output](notes/P020/expected.txt)
+
+Run `python3 -I -B notes/P020/check.py` from the repository root. Expect a final `PASS`.
+
 ## 07 · Where did the two fives go?
 
 The Wang–Zhang map turns 5 + 5 + 1 + 1 + 1 into 7 + 4 + 2. The first gap gives a positive residue of 1. Two other positions give **2**, the number of fives in the original partition.

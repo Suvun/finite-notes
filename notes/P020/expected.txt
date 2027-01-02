@@ -1,0 +1,9 @@
+One-round identity and bounds, exact: 300 cases
+Random data: 3183 (data, T) pairs, cap checked 2338, two-sided bound checked 2523, violations 0
+nu = 2, exact: loss 1 and margin <= 0 in 850 rounds
+m = 4, nu = 1: T=1: -1.0000, T=2: -0.1886, T=3: 0.1041, T=4: 0.2678, T=8: 0.3949, T=16: 0.4505, T=32: 0.4759
+m = 4, nu = 3/2: T=1: -1.0000, T=2: -0.2848, T=3: -0.0264, T=4: 0.1127, T=8: 0.2752, T=16: 0.3249, T=32: 0.3331
+Limit formula: 48 runs, largest deviation below 8.9e-3, critical 5.3e-3, above 2.4e-12
+Queue order and gap recurrence: 1378 steps
+Wrong claim 'cap 2/nu - 1 - 0.01' refuted by 32 pairs
+Wrong claim 'limit is always 1 - 2/m' refuted by 24 runs
